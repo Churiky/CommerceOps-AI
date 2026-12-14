@@ -1,0 +1,34 @@
+{
+  "generated_at": "2026-12-12T06:30:31.286776+00:00",
+  "source_dataset": "kaggle_olist (olistbr/brazilian-ecommerce)",
+  "script": "data/scripts/prepare_olist_demo.py",
+  "synthetic_fields": [
+    "customer.full_name",
+    "customer.email",
+    "customer.phone",
+    "customer.address",
+    "customer.city",
+    "product.name"
+  ],
+  "notes": "Olist BRL prices and 2016-2018 timestamps preserved with BRL currency; customer PII replaced with Faker('vi_VN') synthetic data.",
+  "workspaces": {
+    "glowskin-cosmetics": {
+      "customers": 30,
+      "products": 28,
+      "orders": 30,
+      "order_items": 32
+    },
+    "techgear-vn": {
+      "customers": 30,
+      "products": 30,
+      "orders": 30,
+      "order_items": 32
+    },
+    "aura-fashion": {
+      "customers": 30,
+      "products": 27,
+      "orders": 30,
+      "order_items": 31
+    }
+  }
+}

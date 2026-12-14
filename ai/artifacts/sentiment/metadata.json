@@ -1,0 +1,163 @@
+{
+  "model_name": "sentiment_analyzer",
+  "model_version": "1.0.0",
+  "selected_model": "tfidf_logistic_regression",
+  "labels": [
+    "POSITIVE",
+    "NEUTRAL",
+    "NEGATIVE"
+  ],
+  "random_state": 42,
+  "trained_at": "2026-12-12T06:41:37.049633+00:00",
+  "dataset_dir": "data\\processed\\sentiment",
+  "domain_note": "Trained on social/news Vietnamese comments (minhtoan/vietnamese-comment-sentiment); requires domain evaluation on CSKH data.",
+  "validation_comparison": {
+    "tfidf_logistic_regression": {
+      "accuracy": 0.8692,
+      "macro_f1": 0.7461,
+      "weighted_f1": 0.8729,
+      "per_class": {
+        "POSITIVE": {
+          "precision": 0.7345,
+          "recall": 0.925,
+          "f1": 0.8188,
+          "support": 320
+        },
+        "NEUTRAL": {
+          "precision": 0.9683,
+          "recall": 0.8543,
+          "f1": 0.9077,
+          "support": 714
+        },
+        "NEGATIVE": {
+          "precision": 0.5,
+          "recall": 0.5238,
+          "f1": 0.5116,
+          "support": 21
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "POSITIVE",
+          "NEUTRAL",
+          "NEGATIVE"
+        ],
+        "matrix": [
+          [
+            296,
+            16,
+            8
+          ],
+          [
+            101,
+            610,
+            3
+          ],
+          [
+            6,
+            4,
+            11
+          ]
+        ]
+      }
+    },
+    "tfidf_linear_svc": {
+      "accuracy": 0.8825,
+      "macro_f1": 0.7389,
+      "weighted_f1": 0.8823,
+      "per_class": {
+        "POSITIVE": {
+          "precision": 0.7859,
+          "recall": 0.8719,
+          "f1": 0.8267,
+          "support": 320
+        },
+        "NEUTRAL": {
+          "precision": 0.9374,
+          "recall": 0.902,
+          "f1": 0.9193,
+          "support": 714
+        },
+        "NEGATIVE": {
+          "precision": 0.6154,
+          "recall": 0.381,
+          "f1": 0.4706,
+          "support": 21
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "POSITIVE",
+          "NEUTRAL",
+          "NEGATIVE"
+        ],
+        "matrix": [
+          [
+            279,
+            38,
+            3
+          ],
+          [
+            68,
+            644,
+            2
+          ],
+          [
+            8,
+            5,
+            8
+          ]
+        ]
+      }
+    }
+  },
+  "test_metrics": {
+    "accuracy": 0.9015,
+    "macro_f1": 0.7968,
+    "weighted_f1": 0.904,
+    "per_class": {
+      "POSITIVE": {
+        "precision": 0.8021,
+        "recall": 0.9346,
+        "f1": 0.8633,
+        "support": 321
+      },
+      "NEUTRAL": {
+        "precision": 0.9726,
+        "recall": 0.8936,
+        "f1": 0.9314,
+        "support": 714
+      },
+      "NEGATIVE": {
+        "precision": 0.5385,
+        "recall": 0.6667,
+        "f1": 0.5957,
+        "support": 21
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "POSITIVE",
+        "NEUTRAL",
+        "NEGATIVE"
+      ],
+      "matrix": [
+        [
+          300,
+          17,
+          4
+        ],
+        [
+          68,
+          638,
+          8
+        ],
+        [
+          6,
+          1,
+          14
+        ]
+      ]
+    }
+  }
+}

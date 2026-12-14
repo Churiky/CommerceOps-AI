@@ -1,0 +1,242 @@
+[
+  {
+    "id": "TG-01",
+    "workspace": "techgear-vn",
+    "query": "TechGear VN giao hàng nội thành Hà Nội và TP.HCM mất bao lâu và phí vận chuyển thế nào?",
+    "expected_document": "shipping-policy.md",
+    "expected_section": "Thời gian xử lý & Giao hàng dự kiến",
+    "category": "SHIPPING"
+  },
+  {
+    "id": "TG-02",
+    "workspace": "techgear-vn",
+    "query": "Khi nhận hàng điện tử tôi có được đồng kiểm ngoại quan trước khi thanh toán COD không?",
+    "expected_document": "shipping-policy.md",
+    "expected_section": "Quy định đồng kiểm & Xử lý sự cố giao nhận",
+    "category": "SHIPPING"
+  },
+  {
+    "id": "TG-03",
+    "workspace": "techgear-vn",
+    "query": "Sản phẩm bàn phím bị lỗi phần cứng trong 7 ngày đầu có được đổi mới 1 đổi 1 không?",
+    "expected_document": "return-warranty-policy.md",
+    "expected_section": "Điều kiện Đổi mới trong 7 ngày",
+    "category": "RETURN_REFUND"
+  },
+  {
+    "id": "TG-04",
+    "workspace": "techgear-vn",
+    "query": "Thời gian bảo hành chính hãng và quy trình tiếp nhận bảo hành tại TechGear VN mất bao nhiêu ngày?",
+    "expected_document": "return-warranty-policy.md",
+    "expected_section": "Quy trình tiếp nhận & Thời gian xử lý",
+    "category": "PRODUCT_DEFECT"
+  },
+  {
+    "id": "TG-05",
+    "workspace": "techgear-vn",
+    "query": "Hoàn tiền qua thẻ tín dụng hoặc ví điện tử mất bao lâu thì nhận được?",
+    "expected_document": "return-warranty-policy.md",
+    "expected_section": "Chính sách Hoàn tiền",
+    "category": "RETURN_REFUND"
+  },
+  {
+    "id": "TG-06",
+    "workspace": "techgear-vn",
+    "query": "TechGear VN có hỗ trợ trả góp 0% lãi suất qua thẻ tín dụng không?",
+    "expected_document": "payment-faq.md",
+    "expected_section": "Chính sách Trả góp 0% lãi suất",
+    "category": "PAYMENT"
+  },
+  {
+    "id": "TG-07",
+    "workspace": "techgear-vn",
+    "query": "Tôi đã chuyển khoản ngân hàng nhưng đơn hàng vẫn báo chờ thanh toán thì xử lý sao?",
+    "expected_document": "payment-faq.md",
+    "expected_section": "Tôi đã chuyển khoản nhưng đơn hàng vẫn báo chờ thanh toán",
+    "category": "PAYMENT"
+  },
+  {
+    "id": "TG-08",
+    "workspace": "techgear-vn",
+    "query": "Công ty tôi cần xuất hóa đơn đỏ VAT cho đơn hàng thiết bị công nghệ thì gửi thông tin gì?",
+    "expected_document": "payment-faq.md",
+    "expected_section": "xuất hóa đơn đỏ (VAT)",
+    "category": "PAYMENT"
+  },
+  {
+    "id": "TG-09",
+    "workspace": "techgear-vn",
+    "query": "Bàn phím cơ và chuột không dây của shop có tương thích với macOS không?",
+    "expected_document": "product-faq.md",
+    "expected_section": "tương thích với macOS",
+    "category": "PRODUCT_INQUIRY"
+  },
+  {
+    "id": "TG-10",
+    "workspace": "techgear-vn",
+    "query": "Tai nghe gaming cổng 3.5mm hoặc USB có cắm được cho PlayStation và điện thoại không?",
+    "expected_document": "product-faq.md",
+    "expected_section": "PlayStation",
+    "category": "PRODUCT_INQUIRY"
+  },
+  {
+    "id": "AF-01",
+    "workspace": "aura-fashion",
+    "query": "Đơn hàng quần áo Aura Fashion giao mất mấy ngày và đơn bao nhiêu thì được miễn phí ship?",
+    "expected_document": "shipping-policy.md",
+    "expected_section": "Phí vận chuyển",
+    "category": "SHIPPING"
+  },
+  {
+    "id": "AF-02",
+    "workspace": "aura-fashion",
+    "query": "Khi shipper giao hàng thời trang tôi có được thử đồ trước khi nhận không?",
+    "expected_document": "shipping-policy.md",
+    "expected_section": "Quy định Kiểm hàng & Thử đồ",
+    "category": "SHIPPING"
+  },
+  {
+    "id": "AF-03",
+    "workspace": "aura-fashion",
+    "query": "Tôi muốn thay đổi địa chỉ nhận hàng hoặc hẹn lại lịch giao thì cần báo trước bao lâu?",
+    "expected_document": "shipping-policy.md",
+    "expected_section": "Thay đổi địa chỉ hoặc Hẹn lại lịch giao",
+    "category": "ORDER_STATUS"
+  },
+  {
+    "id": "AF-04",
+    "workspace": "aura-fashion",
+    "query": "Tôi mua áo bị chật, trong bao nhiêu ngày được đổi size và cần điều kiện gì?",
+    "expected_document": "return-exchange-policy.md",
+    "expected_section": "Thời hạn & Điều kiện Đổi hàng",
+    "category": "RETURN_REFUND"
+  },
+  {
+    "id": "AF-05",
+    "workspace": "aura-fashion",
+    "query": "Đồ lót, đồ bơi hoặc sản phẩm giảm giá sâu có được áp dụng đổi trả không?",
+    "expected_document": "return-exchange-policy.md",
+    "expected_section": "KHÔNG áp dụng đổi trả",
+    "category": "RETURN_REFUND"
+  },
+  {
+    "id": "AF-06",
+    "workspace": "aura-fashion",
+    "query": "Nếu đổi size vì lý do cá nhân thì ai chịu phí vận chuyển hai chiều?",
+    "expected_document": "return-exchange-policy.md",
+    "expected_section": "Chi phí vận chuyển khi đổi trả",
+    "category": "RETURN_REFUND"
+  },
+  {
+    "id": "AF-07",
+    "workspace": "aura-fashion",
+    "query": "Aura Fashion chấp nhận thanh toán qua MoMo, ZaloPay hay thẻ tín dụng không?",
+    "expected_document": "payment-faq.md",
+    "expected_section": "hình thức thanh toán",
+    "category": "PAYMENT"
+  },
+  {
+    "id": "AF-08",
+    "workspace": "aura-fashion",
+    "query": "Tôi hủy đơn hàng đã thanh toán trước thì bao lâu nhận lại tiền hoàn?",
+    "expected_document": "payment-faq.md",
+    "expected_section": "hủy đơn hàng đã thanh toán trước",
+    "category": "CANCELLATION"
+  },
+  {
+    "id": "AF-09",
+    "workspace": "aura-fashion",
+    "query": "Làm sao để chọn đúng size quần áo và giày dép tại Aura Fashion?",
+    "expected_document": "product-faq.md",
+    "expected_section": "chọn đúng size",
+    "category": "PRODUCT_INQUIRY"
+  },
+  {
+    "id": "AF-10",
+    "workspace": "aura-fashion",
+    "query": "Cách giặt ủi và bảo quản trang phục lụa, len hoặc phụ kiện da như thế nào?",
+    "expected_document": "product-faq.md",
+    "expected_section": "bảo quản trang phục và phụ kiện da",
+    "category": "PRODUCT_INQUIRY"
+  },
+  {
+    "id": "GS-01",
+    "workspace": "glowskin-cosmetics",
+    "query": "Mỹ phẩm GlowSkin được đóng gói chống sốc như thế nào và nhận hàng bị bể vỡ xử lý ra sao?",
+    "expected_document": "shipping-policy.md",
+    "expected_section": "Tiêu chuẩn Đóng gói Mỹ phẩm",
+    "category": "SHIPPING"
+  },
+  {
+    "id": "GS-02",
+    "workspace": "glowskin-cosmetics",
+    "query": "Biểu phí vận chuyển và thời gian giao hàng dự kiến của GlowSkin Cosmetics là bao nhiêu?",
+    "expected_document": "shipping-policy.md",
+    "expected_section": "Biểu phí vận chuyển",
+    "category": "SHIPPING"
+  },
+  {
+    "id": "GS-03",
+    "workspace": "glowskin-cosmetics",
+    "query": "Nếu sử dụng mỹ phẩm bị kích ứng da thì GlowSkin có chính sách hỗ trợ đổi trả hoặc hoàn tiền không?",
+    "expected_document": "return-refund-policy.md",
+    "expected_section": "Hỗ trợ trường hợp Kích ứng da",
+    "category": "RETURN_REFUND"
+  },
+  {
+    "id": "GS-04",
+    "workspace": "glowskin-cosmetics",
+    "query": "Điều kiện đổi trả mỹ phẩm trong 7 ngày và các trường hợp không được đổi trả là gì?",
+    "expected_document": "return-refund-policy.md",
+    "expected_section": "Điều kiện Đổi trả trong 7 ngày",
+    "category": "RETURN_REFUND"
+  },
+  {
+    "id": "GS-05",
+    "workspace": "glowskin-cosmetics",
+    "query": "Thời gian xử lý hoàn tiền tại GlowSkin Cosmetics mất bao nhiêu ngày làm việc?",
+    "expected_document": "return-refund-policy.md",
+    "expected_section": "Thời gian Xử lý & Hoàn tiền",
+    "category": "RETURN_REFUND"
+  },
+  {
+    "id": "GS-06",
+    "workspace": "glowskin-cosmetics",
+    "query": "Thứ tự sử dụng các bước skincare buổi sáng và buổi tối chuẩn như thế nào?",
+    "expected_document": "product-usage-faq.md",
+    "expected_section": "Thứ tự sử dụng các bước skincare",
+    "category": "PRODUCT_INQUIRY"
+  },
+  {
+    "id": "GS-07",
+    "workspace": "glowskin-cosmetics",
+    "query": "Có thể dùng chung Vitamin C, Niacinamide, AHA/BHA và Retinol trong cùng chu trình không?",
+    "expected_document": "product-usage-faq.md",
+    "expected_section": "Vitamin C, Niacinamide, AHA/BHA và Retinol",
+    "category": "PRODUCT_INQUIRY"
+  },
+  {
+    "id": "GS-08",
+    "workspace": "glowskin-cosmetics",
+    "query": "Cách thử kích ứng Patch Test và lưu ý cho phụ nữ mang thai khi dùng mỹ phẩm là gì?",
+    "expected_document": "product-usage-faq.md",
+    "expected_section": "Patch Test",
+    "category": "PRODUCT_INQUIRY"
+  },
+  {
+    "id": "GS-09",
+    "workspace": "glowskin-cosmetics",
+    "query": "Cách kiểm tra hạn sử dụng EXP và hạn mở nắp PAO trên bao bì mỹ phẩm?",
+    "expected_document": "product-faq.md",
+    "expected_section": "hạn sử dụng (EXP) và hạn mở nắp (PAO)",
+    "category": "PRODUCT_INQUIRY"
+  },
+  {
+    "id": "GS-10",
+    "workspace": "glowskin-cosmetics",
+    "query": "Tại sao một số sản phẩm GlowSkin không có màng co nilon hoặc tem niêm phong và bảo quản serum thế nào?",
+    "expected_document": "product-faq.md",
+    "expected_section": "không có màng co nilon",
+    "category": "PRODUCT_INQUIRY"
+  }
+]

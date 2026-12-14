@@ -1,0 +1,31 @@
+external_id,customer_code,full_name,email,phone,address,city,country,source
+cce89a605105b148387c52e286ac8335,OL-CCE89A60,Quý cô Duyên Vũ,demo.cce89a60@example.invalid,(07)383-4735,968 Hẻm 33 Đường Trường Chinh,TP. Hà Nội,VN,olist_transformed_synthetic
+f5afca14dfa9dc64251cf2b45c54c363,OL-F5AFCA14,Hạnh Trần,demo.f5afca14@example.invalid,(02)478-2613,7 Khóm 68 phố số 6,Thành phố Huế,VN,olist_transformed_synthetic
+05e996469a2bf9559c7122b87e156724,OL-05E99646,Nhật Đặng,demo.05e99646@example.invalid,(02)204-7277,Số 5 đường số 99,Thành phố Huế,VN,olist_transformed_synthetic
+5bb39c890c91b1d26801aa19a9336eac,OL-5BB39C89,Bà Hương Nguyễn,demo.5bb39c89@example.invalid,(06) 9711 7980,Số 660 phố số 2,Thành phố Hồ Chí Minh,VN,olist_transformed_synthetic
+64fb950e760ec8b0db79154a1fa9c1bf,OL-64FB950E,Hồng Dương,demo.64fb950e@example.invalid,+84 65 4051531,Số 6 Hẻm 87 Lê Quang Định,Thành phố Cần Thơ,VN,olist_transformed_synthetic
+e28dd4261bed9c7ba89ecaf411b88f7c,OL-E28DD426,Ông Khoa Phạm,demo.e28dd426@example.invalid,+84 30 5486874,Số 650 Đường Alexandre de Rhodes,thành phố Cần Thơ,VN,olist_transformed_synthetic
+dd854e24b40e3bc2b306946dee252015,OL-DD854E24,Quý ông Dũng Lê,demo.dd854e24@example.invalid,07 5841616,611 Phan Chu Trinh,thành phố Hồ Chí Minh,VN,olist_transformed_synthetic
+e8a332c3433fbd37920ec89fc295d075,OL-E8A332C3,Bảo Mai Đặng,demo.e8a332c3@example.invalid,00 5964016,Số 3 Ngõ 22 Phố 16,TP. Đà Nẵng,VN,olist_transformed_synthetic
+a78b75a2ad06180de06b82857ca442b3,OL-A78B75A2,Quang Mai Trần,demo.a78b75a2@example.invalid,+84-28-565431,Số 7/98 Phố 47,TP. Đà Nẵng,VN,olist_transformed_synthetic
+9c338ea8093192e203bc16add78c123c,OL-9C338EA8,Cô Lan Trần,demo.9c338ea8@example.invalid,02 7155188,62 Ngõ 33 phố số 6,thành phố Hồ Chí Minh,VN,olist_transformed_synthetic
+9a80c8377644236e27f59e83862f1ae2,OL-9A80C837,Cô Hà Vũ,demo.9a80c837@example.invalid,07 8669125,6/38 Lê Quang Định,thành phố Hồ Chí Minh,VN,olist_transformed_synthetic
+8ed14e450a6268ec13f325e7c2eafeed,OL-8ED14E45,Ánh Trần,demo.8ed14e45@example.invalid,+84-24-225358,Số 538 Khu 99 đường số 39,TP. Hồ Chí Minh,VN,olist_transformed_synthetic
+597950088114c1a9e2b27459051f40ff,OL-59795008,Nhiên Thị Nguyễn,demo.59795008@example.invalid,+84 09 4396907,7/53 Ngõ 30 phố Trường Chinh,Thành phố Huế,VN,olist_transformed_synthetic
+d4c5a2a1316f738e72e179d6bb3b6d8f,OL-D4C5A2A1,Bà Nhật Đặng,demo.d4c5a2a1@example.invalid,+84-56-258 8153,Số 373 Ngõ 74 Kinh Dương Vương,Thành phố Huế,VN,olist_transformed_synthetic
+2c5c2fb51bbbcdcc297f3b37449627bb,OL-2C5C2FB5,Trung Xuân Dương,demo.2c5c2fb5@example.invalid,+84-77-470168,Số 69 Ngõ 84 Cộng Hòa,TP. Hà Nội,VN,olist_transformed_synthetic
+aa3d8c9eec8e52e90b117efe5e97a560,OL-AA3D8C9E,Kim Lê,demo.aa3d8c9e@example.invalid,05 6506 0983,7 Khu 29 Đường 65,Thành phố Hải Phòng,VN,olist_transformed_synthetic
+d1b370c90ad7dacb840010a6e89c7e89,OL-D1B370C9,Phương Thị Nguyễn,demo.d1b370c9@example.invalid,+84 25 7872982,56 Khóm 59 Đường Alexandre de Rhodes,TP. Hà Nội,VN,olist_transformed_synthetic
+a1acf95041edd043087a040e89449636,OL-A1ACF950,Khoa Thế Nguyễn,demo.a1acf950@example.invalid,+84-74-993097,13 Trần Bình Trọng,Thành phố Đà Nẵng,VN,olist_transformed_synthetic
+69d8d9775287ba592a957eba2211d351,OL-69D8D977,Huy Trí Bùi,demo.69d8d977@example.invalid,+84-36-897 0283,8/96/652 Khu 89 đường 58,thành phố Huế,VN,olist_transformed_synthetic
+d42ee2c04270ba237933c8bdd5e1c761,OL-D42EE2C0,Quý cô Linh Dương,demo.d42ee2c0@example.invalid,08 4419 8665,5 Trần Hưng Đạo,thành phố Cần Thơ,VN,olist_transformed_synthetic
+5ad934ace4646e3dad70148a823eb138,OL-5AD934AC,Châu Phạm,demo.5ad934ac@example.invalid,(08) 4842 1993,Số 18/233 Phố Cộng Hòa,TP. Hải Phòng,VN,olist_transformed_synthetic
+843ff05b30ce4f75b6170b39c78a8ee5,OL-843FF05B,Vân Lê,demo.843ff05b@example.invalid,07 7345401,Số 36 phố 52,Thành phố Huế,VN,olist_transformed_synthetic
+a8f76d9cb0f8db57cbbfe8d67b257893,OL-A8F76D9C,Thành Vũ,demo.a8f76d9c@example.invalid,08 8728743,57 Lê Quang Định,TP. Huế,VN,olist_transformed_synthetic
+3e8da88b70b67f67a05f66a138bd7f14,OL-3E8DA88B,Nhiên Phạm,demo.3e8da88b@example.invalid,(09) 6685 1612,530 đường Phạm Thế Hiển,thành phố Huế,VN,olist_transformed_synthetic
+230ab395e91b2421bd00ea45b60b23cb,OL-230AB395,Thảo Đặng,demo.230ab395@example.invalid,+84-30-174 2684,493 phố số 8,thành phố Cần Thơ,VN,olist_transformed_synthetic
+1a87b8517b7d31373b50396eb15cb445,OL-1A87B851,Anh Quang Hoàng,demo.1a87b851@example.invalid,(01)878-5191,Số 6/98/822 đường số 89,TP. Đà Nẵng,VN,olist_transformed_synthetic
+d854800a320bbb07b484f76894e4638f,OL-D854800A,Chi Lê,demo.d854800a@example.invalid,+84-67-908740,4 Ngõ 66 Nguyễn Tất Thành,Thành phố Đà Nẵng,VN,olist_transformed_synthetic
+7d527c98f408420a9d5c953e5b89215e,OL-7D527C98,Thảo Bùi,demo.7d527c98@example.invalid,(02) 6567 6618,3 Ngô Quyền,TP. Hải Phòng,VN,olist_transformed_synthetic
+be64f74b2773efd8d765f8417b65d276,OL-BE64F74B,Vi Nguyễn,demo.be64f74b@example.invalid,07 8686 3375,11 Kinh Dương Vương,Thành phố Hải Phòng,VN,olist_transformed_synthetic
+cf4604a56d4e374de013f1ec35280d00,OL-CF4604A5,Hà Hoàng,demo.cf4604a5@example.invalid,+84 79 0306738,Số 58 Phố số 69,thành phố Hải Phòng,VN,olist_transformed_synthetic

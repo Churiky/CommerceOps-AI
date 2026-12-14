@@ -1,0 +1,125 @@
+{
+  "overall": {
+    "queries": 30,
+    "recall_at_1": 1.0,
+    "recall_at_3": 1.0,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "top1_sim_min": 0.6976,
+    "top1_sim_avg": 0.7793,
+    "configured_threshold": 0.65
+  },
+  "by_workspace": {
+    "techgear-vn": {
+      "queries": 10,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "top1_sim_min": 0.6976,
+      "top1_sim_avg": 0.7678
+    },
+    "aura-fashion": {
+      "queries": 10,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "top1_sim_min": 0.7304,
+      "top1_sim_avg": 0.7749
+    },
+    "glowskin-cosmetics": {
+      "queries": 10,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "top1_sim_min": 0.7248,
+      "top1_sim_avg": 0.7952
+    }
+  },
+  "cross_tenant_isolation": [
+    {
+      "target_workspace": "techgear-vn",
+      "foreign_query_from": "aura-fashion",
+      "hits_returned": 5,
+      "cross_tenant_leak": false
+    },
+    {
+      "target_workspace": "techgear-vn",
+      "foreign_query_from": "glowskin-cosmetics",
+      "hits_returned": 5,
+      "cross_tenant_leak": false
+    },
+    {
+      "target_workspace": "aura-fashion",
+      "foreign_query_from": "techgear-vn",
+      "hits_returned": 5,
+      "cross_tenant_leak": false
+    },
+    {
+      "target_workspace": "aura-fashion",
+      "foreign_query_from": "glowskin-cosmetics",
+      "hits_returned": 5,
+      "cross_tenant_leak": false
+    },
+    {
+      "target_workspace": "glowskin-cosmetics",
+      "foreign_query_from": "techgear-vn",
+      "hits_returned": 5,
+      "cross_tenant_leak": false
+    },
+    {
+      "target_workspace": "glowskin-cosmetics",
+      "foreign_query_from": "aura-fashion",
+      "hits_returned": 5,
+      "cross_tenant_leak": false
+    }
+  ],
+  "no_context_handling": [
+    {
+      "workspace": "techgear-vn",
+      "query": "Hướng dẫn công thức nấu phở bò Hà Nội truyền thống",
+      "status": "NO_RELEVANT_CONTEXT",
+      "hits_count": 0
+    },
+    {
+      "workspace": "aura-fashion",
+      "query": "Giá cổ phiếu ngân hàng hôm nay tăng hay giảm",
+      "status": "NO_RELEVANT_CONTEXT",
+      "hits_count": 0
+    },
+    {
+      "workspace": "glowskin-cosmetics",
+      "query": "Chính sách tuyển dụng thực tập sinh kế toán năm 2027",
+      "status": "NO_RELEVANT_CONTEXT",
+      "hits_count": 0
+    }
+  ],
+  "live_generation_samples": [
+    {
+      "workspace": "techgear-vn",
+      "query": "TechGear VN giao hàng nội thành Hà Nội và TP.HCM mất bao lâu và phí vận chuyển thế nào?",
+      "top_citation": "shipping-policy.md",
+      "top_score": 0.7807,
+      "answer_preview": "Chào bạn, \n\nTechGear VN xin thông tin đến bạn chi tiết về thời gian và phí vận chuyển nội thành tại Hà Nội và TP.HCM như sau:\n\n**1. Thời gian giao hàng nội thành:**\n* **Giao hỏa tốc:** Nhận hàng trong vòng **2–4 giờ** kể từ khi xác nhận đơn (áp dụng cho sản phẩm dưới 15 kg trong khung giờ 08:30 – 17",
+      "citations_verified_in_org": true
+    },
+    {
+      "workspace": "aura-fashion",
+      "query": "Đơn hàng quần áo Aura Fashion giao mất mấy ngày và đơn bao nhiêu thì được miễn phí ship?",
+      "top_citation": "shipping-policy.md",
+      "top_score": 0.8153,
+      "answer_preview": "Chào bạn, \n\nCảm ơn bạn đã quan tâm đến sản phẩm của Aura Fashion. Dưới đây là thông tin chi tiết về thời gian giao hàng và chính sách miễn phí vận chuyển:\n\n**1. Thời gian giao hàng:**\n* **Giao hàng tiêu chuẩn nội thành (TP.HCM, Hà Nội):** 1–2 ngày làm việc.\n* **Giao hàng liên tỉnh:** 2–4 ngày làm vi",
+      "citations_verified_in_org": true
+    },
+    {
+      "workspace": "glowskin-cosmetics",
+      "query": "Mỹ phẩm GlowSkin được đóng gói chống sốc như thế nào và nhận hàng bị bể vỡ xử lý ra sao?",
+      "top_citation": "shipping-policy.md",
+      "top_score": 0.7941,
+      "answer_preview": "Chào bạn,\n\nCảm ơn bạn đã quan tâm đến dịch vụ của GlowSkin Cosmetics. Về quy cách đóng gói và chính sách xử lý khi sản phẩm bị bể vỡ, chúng tôi xin thông tin chi tiết đến bạn như sau:\n\n**1. Tiêu chuẩn đóng gói chống sốc đối với mỹ phẩm tại GlowSkin Cosmetics:**\nVì mỹ phẩm là mặt hàng dễ vỡ và nhạy c",
+      "citations_verified_in_org": true
+    }
+  ]
+}

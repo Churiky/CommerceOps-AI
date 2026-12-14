@@ -1,0 +1,29 @@
+external_id,sku,name,category,price,currency,is_active,source
+595fac2a385ac33a80bd5114aec74eb8,SKU-595FAC2A,Perfumery (595FAC),perfumery,118.70,BRL,true,olist_transformed_synthetic
+72a97c271b2e429974398f46b93ae530,SKU-72A97C27,Perfumery (72A97C),perfumery,31.90,BRL,true,olist_transformed_synthetic
+009c09f439988bc06a93d6b8186dce73,SKU-009C09F4,Perfumery (009C09),perfumery,132.40,BRL,true,olist_transformed_synthetic
+5ac9d9e379c606e36a8094a6046f75dc,SKU-5AC9D9E3,Health Beauty (5AC9D9),health_beauty,109.90,BRL,true,olist_transformed_synthetic
+2b4609f8948be18874494203496bc318,SKU-2B4609F8,Health Beauty (2B4609),health_beauty,79.99,BRL,true,olist_transformed_synthetic
+00baba5b58e274d0332a0c8a0a66f877,SKU-00BABA5B,Perfumery (00BABA),perfumery,47.90,BRL,true,olist_transformed_synthetic
+c6c1f263e076bd9c1f1640250a5d0c29,SKU-C6C1F263,Perfumery (C6C1F2),perfumery,179.00,BRL,true,olist_transformed_synthetic
+c7df652246ed7b3300aaf46960c141e4,SKU-C7DF6522,Health Beauty (C7DF65),health_beauty,445.00,BRL,true,olist_transformed_synthetic
+c50ca07e9e4db9ea5011f06802c0aea0,SKU-C50CA07E,Health Beauty (C50CA0),health_beauty,14.49,BRL,true,olist_transformed_synthetic
+5e2ba75ad255ff60b1c76c5bf526ae9b,SKU-5E2BA75A,Health Beauty (5E2BA7),health_beauty,69.90,BRL,true,olist_transformed_synthetic
+75d6b6963340c6063f7f4cfcccfe6a30,SKU-75D6B696,Perfumery (75D6B6),perfumery,56.99,BRL,true,olist_transformed_synthetic
+154e7e31ebfa092203795c972e5804a6,SKU-154E7E31,Health Beauty (154E7E),health_beauty,19.99,BRL,true,olist_transformed_synthetic
+f497ba62f1d6b4f6a3a3266fa8623ad3,SKU-F497BA62,Health Beauty (F497BA),health_beauty,58.20,BRL,true,olist_transformed_synthetic
+7c1bd920dbdf22470b68bde975dd3ccf,SKU-7C1BD920,Health Beauty (7C1BD9),health_beauty,58.99,BRL,true,olist_transformed_synthetic
+1f75be631e988bb0ad750e60e18d043b,SKU-1F75BE63,Health Beauty (1F75BE),health_beauty,13.99,BRL,true,olist_transformed_synthetic
+af0a99476d96dcc1a1baa7c0d9ff6b9d,SKU-AF0A9947,Health Beauty (AF0A99),health_beauty,535.90,BRL,true,olist_transformed_synthetic
+721b56b7d205d6750e97716593bcb370,SKU-721B56B7,Health Beauty (721B56),health_beauty,589.90,BRL,true,olist_transformed_synthetic
+4d8f78374f31cd4b4932c1f2a42c4674,SKU-4D8F7837,Perfumery (4D8F78),perfumery,18.50,BRL,true,olist_transformed_synthetic
+4005df5f887f3c2529f363671fc8f4a5,SKU-4005DF5F,Health Beauty (4005DF),health_beauty,84.99,BRL,true,olist_transformed_synthetic
+61d52f4882421048afd530db53d6f230,SKU-61D52F48,Perfumery (61D52F),perfumery,125.90,BRL,true,olist_transformed_synthetic
+12bc892d6fff0dc42c8177f3665ef00e,SKU-12BC892D,Health Beauty (12BC89),health_beauty,39.49,BRL,true,olist_transformed_synthetic
+c415aad99ee06e0fe8a58c09d3598ef7,SKU-C415AAD9,Health Beauty (C415AA),health_beauty,69.90,BRL,true,olist_transformed_synthetic
+5f42d57952b7815098979a5c4fa6f82a,SKU-5F42D579,Health Beauty (5F42D5),health_beauty,110.32,BRL,true,olist_transformed_synthetic
+ac480ada5f06d9024eae2c6dd9de4c74,SKU-AC480ADA,Perfumery (AC480A),perfumery,7.00,BRL,true,olist_transformed_synthetic
+6906f6d2bb318a3cbb5351653e93ceb4,SKU-6906F6D2,Health Beauty (6906F6),health_beauty,126.99,BRL,true,olist_transformed_synthetic
+7a295e6687ed3e00c8143498115f6ca5,SKU-7A295E66,Health Beauty (7A295E),health_beauty,89.49,BRL,true,olist_transformed_synthetic
+ee0c1cf2fbeae95205b4aa506f1469f0,SKU-EE0C1CF2,Perfumery (EE0C1C),perfumery,53.99,BRL,true,olist_transformed_synthetic
+7fb04722aba7a2b632bac8f9819796f3,SKU-7FB04722,Health Beauty (7FB047),health_beauty,80.00,BRL,true,olist_transformed_synthetic

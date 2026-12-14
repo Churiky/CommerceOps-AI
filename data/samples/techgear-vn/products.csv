@@ -1,0 +1,31 @@
+external_id,sku,name,category,price,currency,is_active,source
+f7e0fa615b386bc9a8b9eb52bc1fff76,SKU-F7E0FA61,Computers Accessories (F7E0FA),computers_accessories,98.00,BRL,true,olist_transformed_synthetic
+a47295965bd091207681b541b26e40a5,SKU-A4729596,Telephony (A47295),telephony,27.99,BRL,true,olist_transformed_synthetic
+c35498fbb4358837ae16850f50c3fd22,SKU-C35498FB,Telephony (C35498),telephony,76.00,BRL,true,olist_transformed_synthetic
+6893767814d1ac82a81bcd365e1cc918,SKU-68937678,Electronics (689376),electronics,9.50,BRL,true,olist_transformed_synthetic
+9b37a918bcf2c8e1064e867cf1df4637,SKU-9B37A918,Electronics (9B37A9),electronics,39.90,BRL,true,olist_transformed_synthetic
+0cd9f302c8a5b076ffa5c3567c6705fd,SKU-0CD9F302,Computers Accessories (0CD9F3),computers_accessories,27.90,BRL,true,olist_transformed_synthetic
+b37b72d5a56f887725c2862184b8cab8,SKU-B37B72D5,Telephony (B37B72),telephony,22.99,BRL,true,olist_transformed_synthetic
+3014e35fd70fce29095ced5cdc89f4ce,SKU-3014E35F,Telephony (3014E3),telephony,24.89,BRL,true,olist_transformed_synthetic
+ad1128daf194f4b6ac4256e16233497c,SKU-AD1128DA,Telephony (AD1128),telephony,45.00,BRL,true,olist_transformed_synthetic
+9d2ff462feaaf88912539b8647e17ab4,SKU-9D2FF462,Computers Accessories (9D2FF4),computers_accessories,394.90,BRL,true,olist_transformed_synthetic
+79da264732f717f10ebf5d102aa6c32a,SKU-79DA2647,Telephony (79DA26),telephony,29.99,BRL,true,olist_transformed_synthetic
+5526b1ae9ab2688cf600783cece249df,SKU-5526B1AE,Computers Accessories (5526B1),computers_accessories,98.44,BRL,true,olist_transformed_synthetic
+20a8603c265d777e25da064113d556f5,SKU-20A8603C,Telephony (20A860),telephony,759.00,BRL,true,olist_transformed_synthetic
+dbb67791e405873b259e4656bf971246,SKU-DBB67791,Computers Accessories (DBB677),computers_accessories,80.90,BRL,true,olist_transformed_synthetic
+b77dd6385638733dd46bf68b093715b7,SKU-B77DD638,Telephony (B77DD6),telephony,28.99,BRL,true,olist_transformed_synthetic
+f1d116eef76f1c526a5f2c5ce1daeaeb,SKU-F1D116EE,Telephony (F1D116),telephony,48.00,BRL,true,olist_transformed_synthetic
+6a8631b72a2f8729b91514db87e771c0,SKU-6A8631B7,Electronics (6A8631),electronics,24.90,BRL,true,olist_transformed_synthetic
+4bb4fb9c85785b75ab4f6559900c7ca1,SKU-4BB4FB9C,Telephony (4BB4FB),telephony,37.99,BRL,true,olist_transformed_synthetic
+044f05bc9de36e8a693a83e4bc79dd0d,SKU-044F05BC,Telephony (044F05),telephony,24.99,BRL,true,olist_transformed_synthetic
+59a5c66f3c04b01ccdb9362174f6ecdf,SKU-59A5C66F,Computers Accessories (59A5C6),computers_accessories,83.00,BRL,true,olist_transformed_synthetic
+de89f330c497e12d2510c2cd2a48a29f,SKU-DE89F330,Telephony (DE89F3),telephony,679.00,BRL,true,olist_transformed_synthetic
+74e47bd907dc11882c23f4c4ce14031f,SKU-74E47BD9,Computers Accessories (74E47B),computers_accessories,39.99,BRL,true,olist_transformed_synthetic
+afeeea6271148ee1bb15173b8187c431,SKU-AFEEEA62,Telephony (AFEEEA),telephony,189.90,BRL,true,olist_transformed_synthetic
+d2f5484cbffe4ca766301b21ab9246dd,SKU-D2F5484C,Computers Accessories (D2F548),computers_accessories,12.88,BRL,true,olist_transformed_synthetic
+a35a9f46dcee0a67c8c7ad8493eb4135,SKU-A35A9F46,Computers Accessories (A35A9F),computers_accessories,31.90,BRL,true,olist_transformed_synthetic
+69594b9c8acebfbd1bbc19f782680d4c,SKU-69594B9C,Consoles Games (69594B),consoles_games,320.00,BRL,true,olist_transformed_synthetic
+d1c427060a0f73f6b889a5c7c61f2ac4,SKU-D1C42706,Computers Accessories (D1C427),computers_accessories,129.00,BRL,true,olist_transformed_synthetic
+6b61c9889ff5ea54a786b54fff36251f,SKU-6B61C988,Computers Accessories (6B61C9),computers_accessories,17.50,BRL,true,olist_transformed_synthetic
+0768657d39e02ff11e1a30708e010588,SKU-0768657D,Fixed Telephony (076865),fixed_telephony,34.99,BRL,true,olist_transformed_synthetic
+91b08d34d0ba4db44da2dc382867ba49,SKU-91B08D34,Telephony (91B08D),telephony,12.99,BRL,true,olist_transformed_synthetic

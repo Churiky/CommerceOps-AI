@@ -1,0 +1,175 @@
+{
+  "project": "CommerceOps AI",
+  "audit_date": "2026-12-12",
+  "raw_data_immutable": true,
+  "datasets": [
+    {
+      "id": "hf_support_qa",
+      "name": "Vietnamese Customer Support QA",
+      "source": "Hugging Face",
+      "source_identifier": "ura-hcmut/Vietnamese-Customer-Support-QA",
+      "license_status": "LICENSE_REQUIRES_VERIFICATION",
+      "files": [
+        {
+          "path": "data/raw/hf_support_qa/train-00000-of-00001.parquet",
+          "format": "parquet",
+          "size_bytes": 1257972,
+          "record_count": 8349,
+          "duplicate_rows": 3
+        },
+        {
+          "path": "data/raw/hf_support_qa/test-00000-of-00001.parquet",
+          "format": "parquet",
+          "size_bytes": 203545,
+          "record_count": 1500,
+          "duplicate_rows": 0
+        }
+      ],
+      "columns": ["question", "answer", "type"],
+      "transformation_status": "AUDITED_NOT_TRANSFORMED",
+      "known_limitations": [
+        "Nội dung chủ yếu thuộc domain phần mềm SaaS/CSKH (vd: DooPage, Pancake), không phải bán lẻ thương mại điện tử thuần túy.",
+        "Có 139 câu hỏi trùng lặp giữa tập train và test (rủi ro data leakage nếu không lọc).",
+        "Cột type trong tập train có lỗi viết hoa/khoảng trắng không đồng nhất."
+      ]
+    },
+    {
+      "id": "hf_ecommerce_chat",
+      "name": "Vietnamese Ecommerce Multi-turn Chat",
+      "source": "Hugging Face",
+      "source_identifier": "5CD-AI/Vietnamese-Ecommerce-Multi-turn-Chat",
+      "license_status": "LICENSE_REQUIRES_VERIFICATION",
+      "files": [
+        {
+          "path": "data/raw/hf_ecommerce_chat/vi_chatalpaca_cleaned.json",
+          "format": "json",
+          "size_bytes": 68994275,
+          "record_count": 12697,
+          "unique_ids": 12697
+        }
+      ],
+      "columns": ["id", "conversations"],
+      "transformation_status": "AUDITED_NOT_TRANSFORMED",
+      "known_limitations": [
+        "Mặc dù tên là Ecommerce Multi-turn Chat, nhiều mẫu thực tế là hội thoại trợ lý tổng quát (ChatAlpaca), chỉ 74.1% chứa từ khóa rộng liên quan mua sắm/hàng hóa.",
+        "Cần lọc theo domain trước khi dùng làm hội thoại CSKH hoặc gán nhãn ticket.",
+        "Phải split theo conversation id để tránh message leakage."
+      ]
+    },
+    {
+      "id": "hf_sentiment",
+      "name": "Vietnamese Comment Sentiment",
+      "source": "Hugging Face",
+      "source_identifier": "minhtoan/vietnamese-comment-sentiment",
+      "license_status": "LICENSE_REQUIRES_VERIFICATION",
+      "files": [
+        {
+          "path": "data/raw/hf_sentiment/vietnamese-comment-sentiment.csv",
+          "format": "csv",
+          "size_bytes": 35165674,
+          "record_count": 13132,
+          "duplicate_ids": 84
+        }
+      ],
+      "columns": [
+        "ID", "Title", "Content", "BriefContent", "URL", "Published Date",
+        "Week", "Keyword", "Group", "Sub", "Keyword 2", "Sentiment",
+        "Ngành", "Source", "Channel", "Author"
+      ],
+      "label_distribution": {
+        "Trung lập": 6968,
+        "neutral": 2527,
+        "Tích cực": 2838,
+        "positive": 575,
+        "Tiêu cực": 192,
+        "negative": 32
+      },
+      "transformation_status": "AUDITED_NOT_TRANSFORMED",
+      "known_limitations": [
+        "Dữ liệu là bình luận mạng xã hội/tin tức (Facebook, chứng khoán, tuyển dụng), không phải ticket CSKH.",
+        "Nhãn Sentiment pha trộn tiếng Việt và tiếng Anh (cần chuẩn hóa về POSITIVE, NEUTRAL, NEGATIVE).",
+        "Mất cân bằng nghiêm trọng: lớp tiêu cực chỉ chiếm ~1.7% (224/13,132).",
+        "Có URL Facebook và tên Author chưa ẩn danh; cần loại bỏ PII khi xử lý."
+      ]
+    },
+    {
+      "id": "kaggle_olist",
+      "name": "Brazilian E-Commerce Public Dataset by Olist",
+      "source": "Kaggle",
+      "source_identifier": "olistbr/brazilian-ecommerce",
+      "license_status": "LICENSE_REQUIRES_VERIFICATION",
+      "files": [
+        {
+          "path": "data/raw/kaggle_olist/olist_customers_dataset.csv",
+          "format": "csv",
+          "size_bytes": 9033957,
+          "record_count": 99441,
+          "primary_key": "customer_id"
+        },
+        {
+          "path": "data/raw/kaggle_olist/olist_orders_dataset.csv",
+          "format": "csv",
+          "size_bytes": 17654914,
+          "record_count": 99441,
+          "primary_key": "order_id"
+        },
+        {
+          "path": "data/raw/kaggle_olist/olist_order_items_dataset.csv",
+          "format": "csv",
+          "size_bytes": 15438671,
+          "record_count": 112650,
+          "primary_key": ["order_id", "order_item_id"]
+        },
+        {
+          "path": "data/raw/kaggle_olist/olist_order_payments_dataset.csv",
+          "format": "csv",
+          "size_bytes": 5777138,
+          "record_count": 103886,
+          "primary_key": ["order_id", "payment_sequential"]
+        },
+        {
+          "path": "data/raw/kaggle_olist/olist_order_reviews_dataset.csv",
+          "format": "csv",
+          "size_bytes": 14451670,
+          "record_count": 99224,
+          "primary_key": "review_id"
+        },
+        {
+          "path": "data/raw/kaggle_olist/olist_products_dataset.csv",
+          "format": "csv",
+          "size_bytes": 2379446,
+          "record_count": 32951,
+          "primary_key": "product_id"
+        },
+        {
+          "path": "data/raw/kaggle_olist/olist_sellers_dataset.csv",
+          "format": "csv",
+          "size_bytes": 174703,
+          "record_count": 3095,
+          "primary_key": "seller_id"
+        },
+        {
+          "path": "data/raw/kaggle_olist/olist_geolocation_dataset.csv",
+          "format": "csv",
+          "size_bytes": 61273883,
+          "record_count": 1000163,
+          "primary_key": null
+        },
+        {
+          "path": "data/raw/kaggle_olist/product_category_name_translation.csv",
+          "format": "csv",
+          "size_bytes": 2613,
+          "record_count": 71,
+          "primary_key": "product_category_name"
+        }
+      ],
+      "transformation_status": "AUDITED_NOT_TRANSFORMED",
+      "known_limitations": [
+        "Dữ liệu nguồn từ Brazil (tiếng Bồ Đào Nha, tiền tệ BRL, mốc thời gian 2016-2018).",
+        "610 sản phẩm thiếu product_category_name; 2 danh mục (pc_gamer, portateis_cozinha_e_preparadores_de_alimentos) chưa có trong bảng dịch tiếng Anh.",
+        "814 review_id bị trùng trong olist_order_reviews_dataset.csv.",
+        "Thông tin định danh khách hàng cần Việt hóa bằng Faker('vi_VN') và gắn nhãn synthetic rõ ràng."
+      ]
+    }
+  ]
+}

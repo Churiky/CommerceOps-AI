@@ -1,0 +1,48 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+dist/
+build/
+.turbo/
+npm-debug.log*
+
+# Data & AI Artifacts (do not commit raw datasets or large trained models)
+data/raw/
+data/interim/
+data/processed/
+*.joblib
+*.pkl
+*.parquet
+backend/storage_uploads/
+storage_uploads/
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+.neon
+# Local-only Impeccable configuration
+.impeccable/config.local.json
+# TypeScript build cache
+*.tsbuildinfo
+# TypeScript build cache
+*.tsbuildinfo
